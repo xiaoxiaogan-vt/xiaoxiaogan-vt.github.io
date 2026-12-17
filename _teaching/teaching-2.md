@@ -8,4 +8,4 @@ date: 2018-01-01
 location: "Tallahassee, Florida"
 ---
 
-Duties included: Teaching assistant for class data structure and algorithm  and class Introduction of Web Application. Held weekly office hours to help students with homework and project assignments. Graded homework, projects, midterms, and finals.
+Duties included: Teaching assistant for class data structure and algorithm  and class Introduction of Web Application. Held weekly office hours to help students with homework and project assignments. Graded homework, projects, midterms, and finals...
